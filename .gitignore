@@ -11,7 +11,7 @@ __pycache__/
 build/
 build_temp/
 develop-eggs/
-dist/
+# dist/ - INCLUIDO para descarga directa del ejecutable
 downloads/
 eggs/
 .eggs/

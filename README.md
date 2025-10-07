@@ -35,23 +35,28 @@ La aplicación cuenta con una interfaz limpia y moderna que incluye:
 
 ## 📦 Instalación
 
-### Opción 1: Ejecutable Portable (Recomendado)
+### Opción 1: Descarga Directa del Ejecutable (Más Fácil) 🚀
+1. **Descarga directa**: Ve a la carpeta [`dist/`](https://github.com/SwonDev/CopyNest/tree/master/dist) del repositorio
+2. **Descarga `CopyNest.exe`** - Haz clic derecho → "Guardar como..."
+3. **Ejecuta directamente** - No requiere instalación ni Python
+4. **Configuración automática** - Se guarda en el mismo directorio
+
+### Opción 2: Ejecutable desde Releases
 1. Descarga el archivo `CopyNest.exe` desde [Releases](https://github.com/SwonDev/CopyNest/releases)
 2. Ejecuta directamente - no requiere instalación
 3. La configuración se guarda automáticamente en el mismo directorio
 
-### Opción 2: Desde Código Fuente
+### Opción 3: Desde Código Fuente
 ```bash
 # Clona el repositorio
 git clone https://github.com/SwonDev/CopyNest.git
 cd CopyNest
 
-# Instala dependencias
-pip install -r requirements.txt
-
-# Ejecuta la aplicación
+# Ejecuta la aplicación (Python 3.7+ requerido)
 python main_simple.py
 ```
+
+> **💡 Recomendación**: Usa la **Opción 1** para la experiencia más simple - solo descarga y ejecuta.
 
 ## 🚀 Uso Rápido
 
@@ -90,14 +95,20 @@ CopyNest excluye automáticamente:
 
 ## 📋 Dependencias
 
+**Para ejecutar desde código fuente:**
 ```txt
-tkinter (incluido en Python)
-zipfile (incluido en Python)
-threading (incluido en Python)
-json (incluido en Python)
-os (incluido en Python)
-datetime (incluido en Python)
+✅ Solo librerías estándar de Python (incluidas por defecto):
+- tkinter (interfaz gráfica)
+- zipfile (compresión)
+- threading (procesamiento paralelo)
+- json (configuración)
+- os (sistema de archivos)
+- datetime (timestamps)
+- shutil (operaciones de archivos)
+- pathlib (manejo de rutas)
 ```
+
+**Para el ejecutable:** ¡No se requiere nada! Es completamente portable.
 
 ## 🔧 Compilación
 
