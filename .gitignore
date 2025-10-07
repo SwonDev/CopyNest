@@ -1,0 +1,74 @@
+# CopyNest - .gitignore
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribución / empaquetado
+.Python
+build/
+build_temp/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec.bak
+
+# Archivos de configuración local
+backup_config.json
+*.log
+Backup_Log_*.txt
+
+# Carpetas de prueba
+test_archivos_problematicos/
+portable/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Archivos del sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de documentación innecesarios
+README_PORTABLE.md
+MEJORAS_IMPLEMENTADAS.md
+LISTO_PARA_USAR.txt
+
+# Scripts de compilación
+*.bat
+crear_*.py
+compilar_*.py
+test_*.py

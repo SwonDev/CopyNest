@@ -1,0 +1,19 @@
+# CopyNest - Backup Inteligente
+# Dependencias para ejecutar desde código fuente
+
+# Nota: CopyNest utiliza únicamente librerías estándar de Python
+# No se requieren dependencias externas para la funcionalidad básica
+
+# Para compilación del ejecutable:
+pyinstaller>=5.0.0
+
+# Librerías estándar utilizadas (incluidas en Python):
+# - tkinter (interfaz gráfica)
+# - zipfile (compresión)
+# - threading (procesamiento en paralelo)
+# - json (configuración)
+# - os (sistema de archivos)
+# - datetime (timestamps)
+# - shutil (operaciones de archivos)
+# - pathlib (manejo de rutas)
+# - logging (sistema de logs)
