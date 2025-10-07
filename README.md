@@ -140,6 +140,7 @@ Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más det
 
 - GitHub: [@SwonDev](https://github.com/SwonDev)
 - Proyecto: [CopyNest](https://github.com/SwonDev/CopyNest)
+- ☕ Apoya el proyecto: [Ko-Fi](https://ko-fi.com/swonproject)
 
 ## 🔄 Historial de Versiones
 
